@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Smooth scroll behavior for all anchor navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optional: Add a subtle scroll-snap for sections */
+html {
+  scroll-snap-type: y proximity;
+}
+
+body {
+  scroll-snap-align: start;
+}
